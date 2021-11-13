@@ -1,5 +1,3 @@
-**HABBO AIR CURRENTLY DOESN'T WORK FOR MAC**
-
 There are some known issues with the execution G-Earth, please read this through carefully.
 
 First of all, make sure you have extracted the .rar file into its own folder.
