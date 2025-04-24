@@ -30,9 +30,7 @@ There is a few steps u have to complete in order to get it to work on MacOS.
 -->
 ### Signing of G-Mem
 1. Open `Terminal` (press `⌘ + Enter`, type `Terminal` to open it from spotlight)
-<!---
 2. Type `sudo codesign --force --sign - ` (do not press enter yet)
--->
 3. Drag the `G-Mem` or `G-Memz` file into your terminal window *(this will append the path to the terminal)*
 <!---
 Your terminal window should now resemble the following:
