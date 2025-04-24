@@ -9,7 +9,7 @@ that is used to decrypt packets coming from the Habbo server.
 There is a few steps u have to complete in order to get it to work on MacOS.
 
 ## Code-Sign G-Mem file and make it executable 
-
+<!---
 ### Certificate Creation
 1. Open `Keychain Access` (press `⌘ + Enter`, type `KeyChain Access` to open it from spotlight)
 2. Navigate from the top menu to `Keychain Access > Certificate Assistant > Create Certificate...`
@@ -27,16 +27,18 @@ There is a few steps u have to complete in order to get it to work on MacOS.
 ![Screenshot 2023-03-30 at 14 42 50](https://user-images.githubusercontent.com/102377087/228839468-982365d9-925c-44cf-a87d-fc6c268d05c8.png)
 
 6. Enter your login credentials when prompted and press `Done`
-
+-->
 ### Signing of G-Mem
 1. Open `Terminal` (press `⌘ + Enter`, type `Terminal` to open it from spotlight)
-2. Type `codesign -fs "gmem-cert" ` (do not press enter yet)
-3. Drag the `G-Mem` file into your terminal window *(this will append the path to the terminal)*
-
+<!---
+2. Type `sudo codesign --force --sign - ` (do not press enter yet)
+-->
+3. Drag the `G-Mem` or `G-Memz` file into your terminal window *(this will append the path to the terminal)*
+<!---
 Your terminal window should now resemble the following:
 
 ![Screenshot 2023-03-30 at 14 49 28](https://user-images.githubusercontent.com/102377087/228841126-77b0184b-4c7d-44e0-9f7c-56103a957a81.png)
-
+-->
 4. Now press enter and enter your login credentials when prompted.
 
 ### Making G-Mem executable
