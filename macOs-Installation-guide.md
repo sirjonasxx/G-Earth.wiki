@@ -32,12 +32,12 @@ There is a few steps u have to complete in order to get it to work on MacOS.
 1. Open `Terminal` (press `⌘ + Enter`, type `Terminal` to open it from spotlight)
 2. Type `sudo codesign --force --sign - ` (do not press enter yet)
 3. Drag the `G-Mem` or `G-Memz` file into your terminal window *(this will append the path to the terminal)*
+4. Now press enter and enter your login credentials when prompted. 
 <!---
 Your terminal window should now resemble the following:
 
 ![Screenshot 2023-03-30 at 14 49 28](https://user-images.githubusercontent.com/102377087/228841126-77b0184b-4c7d-44e0-9f7c-56103a957a81.png)
 -->
-4. Now press enter and enter your login credentials when prompted.
 
 ### Making G-Mem executable
 1. Open `Terminal` (press `⌘ + Enter`, type `Terminal` to open it from spotlight)
